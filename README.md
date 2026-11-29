@@ -57,3 +57,7 @@ I'm following some habits from healthcare software, like keeping an audit log an
 
 Here is a screenshot of the login UI, it currently isn't connected to the back end 
 <img width="1359" height="794" alt="Screenshot 2026-11-23 at 12 03 34 AM" src="https://github.com/user-attachments/assets/92131c7d-7488-434d-a5bb-37bd49f7fa4e" />
+
+11/28/26 7:54pm Eastern time
+
+I've updated my prisma table to include the "lasName" column in the "Patients" table since I didn't realize I hadn't migrated it during my last commit. I also finished the "VisitType",and "Patients" routing
