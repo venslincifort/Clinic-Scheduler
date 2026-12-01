@@ -188,16 +188,3 @@ button, input { font: inherit; color: inherit; }
   .spinner { animation-duration: 2.4s; }
 }
 
-/* ---------- Dashboard placeholder ---------- */
-.dash__bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 24px;
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
-}
-.dash__user { display: flex; align-items: center; gap: 16px; }
-.dash__main { padding: 40px 24px; max-width: 720px; margin: 0 auto; }
-.dash__main h1 { font-size: 28px; margin-bottom: 8px; }
-.dash__main p { color: var(--muted); }

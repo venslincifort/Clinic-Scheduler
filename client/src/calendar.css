@@ -1,0 +1,109 @@
+/* Calendar page, booking dialog, and appointment panel.
+   Uses the color variables from styles.css, with fallbacks. */
+
+.btn--auto { width: auto; }
+
+.btn--danger { background: var(--danger, #b42318); color: #fff; }
+
+.btn--danger:hover:not(:disabled) { background: var(--danger, #b42318); filter: brightness(0.92); }
+
+.muted { color: var(--muted, #4a6068); font-size: 14px; }
+
+/* ---------- Calendar ---------- */
+.cal { max-width: 1200px; margin: 0 auto; padding: 24px; }
+
+.cal__bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+
+.cal__bar h1 { font-size: 28px; margin-bottom: 2px; }
+
+.cal__sub { color: var(--muted, #4a6068); font-size: 14px; }
+
+.cal__nav { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.cal__week { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+
+.cal__day { background: var(--surface, #fff); border: 1px solid var(--line, #b9c9c9); border-radius: 10px; padding: 12px; min-height: 140px; }
+
+.cal__day--today { border: 2px solid var(--btn-bg, #0e7c7b); }
+
+.cal__dayhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+
+.cal__date { font-size: 14px; font-weight: 600; }
+
+.cal__add { background: none; border: 0; padding: 4px 6px; border-radius: 6px; font-size: 13px; font-weight: 600; color: var(--btn-bg, #0e7c7b); cursor: pointer; }
+
+.cal__empty { color: var(--muted, #4a6068); font-size: 13px; }
+
+.appt {
+  display: flex; flex-direction: column; gap: 2px;
+  width: 100%; margin-bottom: 8px; padding: 8px; text-align: left;
+  background: var(--notice-bg, #e8f3f2); color: var(--ink, #10242b);
+  border: 0; border-radius: 8px; font-size: 13px; cursor: pointer;
+}
+
+.appt:hover { filter: brightness(0.96); }
+
+.appt__time { font-weight: 600; }
+
+.appt__tag { font-size: 11px; font-weight: 600; }
+
+/* ---------- Dialog ---------- */
+.modal {
+  width: min(560px, calc(100vw - 32px)); max-height: calc(100vh - 48px);
+  padding: 0; border: 1px solid var(--line, #b9c9c9); border-radius: 12px;
+  background: var(--surface, #fff); color: var(--ink, #10242b);
+}
+
+.modal::backdrop { background: rgba(0, 0, 0, 0.45); }
+
+.modal__body { padding: 20px; }
+
+.modal__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+
+.modal__head h2 { font-size: 20px; }
+
+.group { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; }
+
+.group legend { padding: 0; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
+
+.field select, .field textarea {
+  width: 100%; padding: 0 14px; background: var(--surface, #fff);
+  border: 1px solid var(--line, #b9c9c9); border-radius: 8px;
+}
+
+.field select { height: 46px; }
+
+.field textarea { padding: 10px 14px; resize: vertical; }
+
+.stack { display: flex; flex-direction: column; gap: 12px; }
+
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.row--end { justify-content: flex-end; }
+
+.chip {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 8px 12px; background: var(--notice-bg, #e8f3f2); border-radius: 8px;
+}
+
+.picklist { list-style: none; margin: 0; padding: 0; max-height: 180px; overflow-y: auto; border: 1px solid var(--line, #b9c9c9); border-radius: 8px; }
+
+.picklist li + li { border-top: 1px solid var(--line, #b9c9c9); }
+
+.pick { display: block; width: 100%; padding: 10px 12px; text-align: left; background: none; border: 0; color: inherit; cursor: pointer; }
+
+.pick:hover { background: var(--notice-bg, #e8f3f2); }
+
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+
+.slot {
+  height: 40px; background: var(--surface, #fff); color: var(--ink, #10242b);
+  border: 1px solid var(--line, #b9c9c9); border-radius: 8px; font-weight: 500; cursor: pointer;
+}
+.slot--on { background: var(--btn-bg, #0e7c7b); border-color: var(--btn-bg, #0e7c7b); color: var(--btn-ink, #fff); }
+
+.details { display: grid; grid-template-columns: 80px 1fr; gap: 8px 12px; margin: 0 0 16px; }
+
+.details dt { color: var(--muted, #4a6068); font-size: 14px; }
+
+.details dd { margin: 0; }
