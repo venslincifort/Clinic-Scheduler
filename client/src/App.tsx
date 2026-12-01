@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router-dom";
 import RequireAuth from "./auth/RequireAuth";
-import DashboardPage from "./pages/DashboardPage";
+import CalendarPage from "./pages/CalendarPage";
 import LoginPage from "./pages/LoginPage";
 
 export default function App() {
@@ -11,7 +11,7 @@ export default function App() {
         path="/"
         element={
           <RequireAuth>
-            <DashboardPage />
+            <CalendarPage />
           </RequireAuth>
         }
       />
