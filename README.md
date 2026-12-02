@@ -82,6 +82,9 @@ In this screenshot, I attempted to create another appointment for another patien
 This page allows you to either reschedule, cancel, or mark an appointment completed
 <img width="1014" height="791" alt="Screenshot 2026-12-01 at 6 34 05 PM" src="https://github.com/user-attachments/assets/578a4086-10d2-45bf-a1ce-33bfbd291a90" />
 
+Note:After reviewing the screenshots I realized I set Goodsman's birth year to 0026 instead of 2004 like I intended
+
+
 
 
 
