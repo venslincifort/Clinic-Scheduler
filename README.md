@@ -61,3 +61,27 @@ Here is a screenshot of the login UI, it currently isn't connected to the back e
 11/28/26 7:54pm Eastern time
 
 I've updated my prisma table to include the "lasName" column in the "Patients" table since I didn't realize I hadn't migrated it during my last commit. I also finished the "VisitType",and "Patients" routing
+
+12/01/2026 6:57pm Eastern time
+
+The scheduling page is complete, this is an initial preview of the scheduling page
+<img width="1015" height="791" alt="Screenshot 2026-12-01 at 6 19 16 PM" src="https://github.com/user-attachments/assets/47abdfa1-8154-4f81-9738-81f809109962" />
+
+From the scheduling page, you can choose to book an appointment and/or create a new patient 
+<img width="1017" height="797" alt="Screenshot 2026-12-01 at 6 32 22 PM" src="https://github.com/user-attachments/assets/a79d14a8-244e-4784-92af-322d8bc3b57f" />
+
+In this screenshot, I selected a patient that I created (Williams Goodswill) to create an appointment and select an available time slot
+<img width="1014" height="796" alt="Screenshot 2026-12-01 at 6 33 24 PM" src="https://github.com/user-attachments/assets/b8804c6e-e94b-4f78-b62f-88c4b0f29f2c" />
+
+After creating an appointment, the scheduling page will change to reflect the appointment and timeslot
+<img width="1013" height="793" alt="Screenshot 2026-12-01 at 6 33 30 PM" src="https://github.com/user-attachments/assets/cb1a0dbb-6adc-4e48-8c93-0a741b216f88" />
+
+In this screenshot, I attempted to create another appointment for another patient (Test patient), but the double_booking constraint that was set in the db prevents timeslots to be booked if it's currently being used
+<img width="1011" height="786" alt="Screenshot 2026-12-01 at 6 34 14 PM" src="https://github.com/user-attachments/assets/e5744c1a-bc86-47bb-84ef-b5d1c96fed1b" />
+
+This page allows you to either reschedule, cancel, or mark an appointment completed
+<img width="1014" height="791" alt="Screenshot 2026-12-01 at 6 34 05 PM" src="https://github.com/user-attachments/assets/578a4086-10d2-45bf-a1ce-33bfbd291a90" />
+
+
+
+
